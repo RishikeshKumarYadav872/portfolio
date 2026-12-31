@@ -1,6 +1,8 @@
 # Portfolio
 
-My portfolio website. The first screen is a small model of [ExamSaathi](https://github.com/RishikeshKumarYadav872/ExamSaathi): pick a question, and the page of notes that answers it rises with the quote marked.
+My portfolio website: https://rishikesh-yadav.vercel.app
+
+The first screen is a small model of [ExamSaathi](https://github.com/RishikeshKumarYadav872/ExamSaathi): pick a question, and the page of notes that answers it rises with the quote marked.
 
 It is plain HTML, CSS and JavaScript, with no build step. Open `index.html` in a browser to run it.
 
