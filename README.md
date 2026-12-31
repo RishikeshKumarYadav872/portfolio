@@ -9,3 +9,8 @@ It is plain HTML, CSS and JavaScript, with no build step. Open `index.html` in a
 - `index.html`: the page and its styles
 - `scene.js`: the 3D scene
 - `three.min.js`: [three.js](https://threejs.org) 0.149.0 (MIT licence)
+
+## Projects on the page
+
+- [ExamSaathi](https://github.com/RishikeshKumarYadav872/ExamSaathi): answers questions from your own PDFs, with the page and the exact quote
+- [Sniplink](https://github.com/RishikeshKumarYadav872/URL_Shortener): a URL shortener with QR codes, custom aliases and click tracking ([live](https://url-rishi.vercel.app))
