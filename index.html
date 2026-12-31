@@ -77,6 +77,7 @@ figcaption{margin-top:14px;font-size:16px;color:var(--soft)}
 .flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px;counter-reset:s}.flow li{counter-increment:s;padding:22px;font-size:17px;line-height:1.4}.flow li:before{content:counter(s);display:block;margin-bottom:34px;font:800 40px/1 Archivo;font-stretch:80%;color:var(--mark)}
 .stack{margin-top:26px;color:var(--soft)}.stack b{color:var(--ink);font-weight:600}
 .snip{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.snip .pic{display:grid;align-items:center;padding:clamp(20px,3.4vw,52px);background:#080b12}.snip .txt{padding:clamp(24px,3.4vw,52px)}.snip h2{font-size:clamp(38px,4vw,56px)}.snip p{margin-top:16px}.snip .row{margin-top:26px}
+.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px clamp(28px,5vw,80px);margin-top:18px;padding:clamp(24px,3.4vw,52px)}.wide h2{font-size:clamp(38px,4vw,56px)}.wide .row{margin-top:26px}.wide p+p{margin-top:16px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}.pair .card{display:flex;flex-direction:column;align-items:start;padding:clamp(24px,3vw,44px)}.pair p{margin:14px 0 22px;color:var(--soft);max-width:46ch}.pair .big{margin-bottom:26px;font-size:clamp(56px,6.4vw,92px)}.pair .pill{margin-top:auto}
 .skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}.skills .card{padding:26px}.skills h3{margin-bottom:20px;color:var(--mark);font-size:21px}.skills li{padding:9px 0;border-top:1px solid var(--line);font-size:19px}
 
@@ -89,7 +90,7 @@ figcaption{margin-top:14px;font-size:16px;color:var(--soft)}
 #top{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;padding-top:104px}.who{grid-row:auto}#gap{min-height:0;height:min(86vw,440px)}.ask{justify-self:start}h1 b{font-size:clamp(60px,20vw,160px)}
 #results{height:200vh}.pin{grid-template-columns:minmax(0,1fr);align-content:center;row-gap:8px}#gap2{height:34vh;order:-1}.num{font-size:clamp(112px,33vw,210px)}
 .snip,.about .w{grid-template-columns:minmax(0,1fr)}.about .w{gap:0}.about img{max-width:320px;order:2;padding:0}.about .t{padding-bottom:20px}}
-@media(max-width:560px){nav .w{gap:20px}.lead{font-size:19px}.bars li{grid-template-columns:minmax(0,1fr) auto;gap:6px 16px}.bars span{order:-2}.bars .num{order:-1;font-size:32px}.bars .t{grid-column:1/-1}.bars i{height:24px}.pair,.flow,.skills{grid-template-columns:minmax(0,1fr)}.flow li{display:grid;grid-template-columns:44px 1fr;align-items:center}.flow li:before{margin:0}.shot{padding:26px 26px 0}}
+@media(max-width:560px){nav .w{gap:20px}.lead{font-size:19px}.bars li{grid-template-columns:minmax(0,1fr) auto;gap:6px 16px}.bars span{order:-2}.bars .num{order:-1;font-size:32px}.bars .t{grid-column:1/-1}.bars i{height:24px}.pair,.wide,.flow,.skills{grid-template-columns:minmax(0,1fr)}.flow li{display:grid;grid-template-columns:44px 1fr;align-items:center}.flow li:before{margin:0}.shot{padding:26px 26px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -122,6 +123,7 @@ figcaption{margin-top:14px;font-size:16px;color:var(--soft)}
 
 <section class="w sec"><div class="card snip"><div class="pic"><img src="sniplink-form.png" width="1528" height="536" loading="lazy" alt="Sniplink form with a long URL typed in, a field for a custom alias and the Shorten button."></div>
 <div class="txt"><h2>Sniplink</h2><p>A live URL shortener with QR codes, custom aliases and click tracking.</p><p class="soft">Visitors are redirected first and the click is saved afterwards, so nobody waits for the tracking. IP addresses are hashed before they are stored.</p><p class="stack"><b>Built with</b> Next.js, TypeScript, PostgreSQL, Prisma and Redis.</p><div class="row"><a class="pill main" href="https://url-rishi.vercel.app/">Open the app</a><a class="pill" href="https://github.com/RishikeshKumarYadav872/URL_Shortener">Code</a></div></div></div>
+<div class="card wide"><div><h2>Trademark consultancy</h2><div class="row"><a class="pill main" href="https://trademark-consultancy.vercel.app/">Open the site</a><a class="pill" href="https://github.com/RishikeshKumarYadav872/trademark_consultancy">Code</a></div></div><div><p>A live website for a firm that helps businesses register trademarks.</p><p class="soft">Clients can send an enquiry, sign in to file an application, upload their documents and check the status. New enquiries reach the firm by email.</p><p class="stack"><b>Built with</b> Django, Python, PostgreSQL, HTML and Tailwind CSS.</p></div></div>
 <div class="pair"><div class="card"><div class="num big">300+</div><h3>Data structures and algorithms</h3><p>Problems solved so far. My C++ solutions are on GitHub, each with its problem statement.</p><a class="pill" href="https://github.com/RishikeshKumarYadav872/DSA_daily_Practice">See the solutions</a></div>
 <div class="card"><div class="num big">Team of 4</div><h3>Crop yield prediction</h3><p>My final-year project. It will forecast crop yield and show farmers what drives the forecast. The design is written, and the build comes next.</p></div></div></section>
 
@@ -138,7 +140,7 @@ figcaption{margin-top:14px;font-size:16px;color:var(--soft)}
 <script>
 {
 const $=i=>document.getElementById(i);
-$('sk').innerHTML=[['Languages','C++, C, Java, Python, JavaScript, TypeScript, SQL'],['Web','React, Next.js, FastAPI, Tailwind CSS, HTML, CSS'],['Data','PostgreSQL, pgvector, MySQL, Redis, Prisma'],['Tools','Git, GitHub Actions, Docker, Vercel']].map(([h,l])=>`<div class="card"><h3>${h}</h3><ul>${l.split(', ').map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('sk').innerHTML=[['Languages','C++, C, Java, Python, JavaScript, TypeScript, SQL'],['Web','React, Next.js, FastAPI, Django, Tailwind CSS, HTML, CSS'],['Data','PostgreSQL, pgvector, MySQL, Redis, Prisma'],['Tools','Git, GitHub Actions, Docker, Vercel']].map(([h,l])=>`<div class="card"><h3>${h}</h3><ul>${l.split(', ').map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 const sets=[['1,143 passages',[94.3,81.1,98.1],'53 questions. The large library adds about 1,000 unrelated passages, to make the search harder.'],['105 passages',[98.1,90.6,98.1],'The same 53 questions in the small library. Here, searching by meaning alone does just as well.']];
 const names=['By meaning','By exact words','Both together'];
 $('bars').innerHTML=names.map(n=>`<li><span>${n}</span><div class="t"><i></i></div><b class="num"></b></li>`).join('');
